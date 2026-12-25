@@ -1,22 +1,47 @@
-# Project Name: Have-not-decided-yet
-This is a open source project that make a tool which present Adversarial Perturbation for all people who wish this.
-But its name has not decided so if you have any idea, please tell us.
+# Project Name ```Have not decided yet```
 
-## Current status of this project
-It has been just few times since this project started, so there is no codes, few people.
+## About
+This project aims to develop an open-source tool that provides functionality allowing anyone to apply adversarial noise patterns to image files.
 
-## Goal
-Our current goal is to enable even people with little programming experience to apply adversarial noise patterns to images and prevent AI from learning undesirable patterns.
+## Motivation
+This project began when Akheke, the project’s creator, discussed AI with a friend during a conversation about illustrations and realized there were no readily available tools that could apply free, AI-detection-resistant patterns to image files. The goal of this project is not merely to create a tool that provides one method to prevent images from being recognized by AI. It also aims to ensure that users can properly recognize the processes the tool is performing and clearly understand the principles behind its operation. This goal stems from Akheke’s observation that there is a significant gap in AI knowledge between programmers and non-programmers. In particular, within the world of illustration—where creators are heavily influenced by AI yet often find it difficult to grasp its specific principles and nature—Akheke recognized that this knowledge gap may be limiting people’s ability to fully consider the nature of AI and how to address it. 
 
-## Ideas
-These are the ideas currently being considered by Akheke, who is writing this. Please feel free to point out anything else you think is necessary, unnecessary, or could be improved.
-- Creating a script that makes it easy to set up the runtime environment and uninstall it
-- Implementation of CUI and GUI
-- Creating non-English versions for users who are not proficient in English
-- Create scripts early on to automate tasks such as updates, thereby simplifying version control
-- When generating adversarial noise patterns, this allows for flexible loading and management of the actual target model.
-- set up a webpage to make it easier to resolve issues and the like
+## Goals
+- Development of a Tool That Allows for the Intuitive Application of Adversarial Noise Patterns to Image Files
+- Creating documentation for the developed tool that anyone can easily understand
 
-## Development Philosophy
-Programming language: Python
-If you have any ideas or questions, please feel free to leave a comment in the Issues section or elsewhere. Since this project is being developed by someone who isn't very familiar with open source, there are likely areas for improvement, and I'd appreciate it if you could point those out.
+## Development Status
+ 
+This project is currently in early development.
+ 
+### Current Status
+- [ ] Decide this project name
+- [x] Python development environment using uv
+- [x] Basic testing environment using pytest
+- [x] Setting Up Format Management Using ruff
+- [ ] Make documents
+- [ ] Image loading and saving
+- [ ] AI model loading
+- [ ] Adversarial noise generation
+
+### Next Steps
+We are currently preparing the basic image processing functionality.
+
+For detailed development plans, see the
+[Development Roadmap](ROADMAP.md).
+
+## Getting Started
+First, check whether Git and uv are installed on your PC; if not, install them. Since uv can also manage Python itself, start by ensuring that uv is installed.
+Next, clone the repository from GitHub to your local machine and use `cd` to navigate to the root directory.
+Finally, run `uv sync` in the project root directory to automatically set up the required Python version and dependency libraries.
+This will allow you to set up the environment for this project.
+
+## Contributing
+There are currently several ways to participate in this project:
+- Implementing features listed as “to be implemented” in ROADMAP.md
+- Fixing code issues reported in issues and elsewhere
+- Making suggestions regarding the project's structure
+- Creating, reviewing, editing, and translating documentation into multiple languages
+
+## License
+Apache-2.0 license
