@@ -29,7 +29,7 @@ Establish a maintainable development environment and prepare the project for ope
 - [x] Create and improve project documentation.
 - [x] Select an open-source license.
 - [ ] Decide this project name.
-- [ ] Establish contribution guidelines.
+- [x] Establish contribution guidelines.
 - [ ] Configure automated testing using GitHub Actions.
 - [ ] Define the initial software architecture.
 ### Completion Criteria
