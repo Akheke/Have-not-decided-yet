@@ -30,7 +30,7 @@ Establish a maintainable development environment and prepare the project for ope
 - [x] Select an open-source license.
 - [ ] Decide this project name.
 - [x] Establish contribution guidelines.
-- [ ] Configure automated testing using GitHub Actions.
+- [x] Configure automated testing using GitHub Actions.
 - [ ] Define the initial software architecture.
 ### Completion Criteria
 - Contributors can reproduce the development environment.
